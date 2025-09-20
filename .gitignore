@@ -1,0 +1,26 @@
+# Pastas e arquivos de build do Delphi
+*.bak
+*.dcp
+*.dcu
+*.bpl
+*.dpl
+*.res
+*.lib
+*.obj
+*.map
+*.tds
+*.dcuil
+
+# Pasta de saida do projeto
+__history/
+Win32/
+Win64/
+osx32/
+iOSDevice64/
+iOSSimulator/
+Android/
+
+# Executáveis
+*.exe
+*.dll
+*.so

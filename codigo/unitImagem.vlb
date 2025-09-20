@@ -1,0 +1,11 @@
+﻿[dsImagem]
+Coordinates=126,71,65,33
+
+[qry]
+Coordinates=60,20,40,33
+
+[]
+Coordinates=127,10,82,51
+Visible=True
+ExplicitSubNodes=MultiFrameImage
+

@@ -1,0 +1,63 @@
+object formProcVariaveis: TformProcVariaveis
+  Left = 0
+  Top = 0
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Vari'#225'veis'
+  ClientHeight = 99
+  ClientWidth = 381
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  OnClose = FormClose
+  OnCreate = FormCreate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pnlBotao: TPanel
+    Left = 0
+    Top = 56
+    Width = 381
+    Height = 43
+    Align = alBottom
+    BevelInner = bvLowered
+    TabOrder = 0
+    ExplicitTop = 55
+    object btnVisualizar: TcxButton
+      Left = 217
+      Top = 9
+      Width = 75
+      Height = 25
+      Caption = 'Visualizar'
+      ModalResult = 1
+      TabOrder = 0
+      OnClick = btnVisualizarClick
+    end
+    object btnFechar: TcxButton
+      Left = 294
+      Top = 9
+      Width = 75
+      Height = 25
+      Caption = 'Fechar'
+      ModalResult = 2
+      TabOrder = 1
+      OnClick = btnFecharClick
+    end
+  end
+  object pnlComponente: TPanel
+    Left = 0
+    Top = 0
+    Width = 381
+    Height = 56
+    Align = alClient
+    BevelInner = bvLowered
+    TabOrder = 1
+    ExplicitTop = 40
+    ExplicitWidth = 388
+    ExplicitHeight = 102
+  end
+end

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2020/04/07 23:00:51.000.126,=C:\Sistemas2\Projetos\Unit1.pas</Transaction>
+    <Transaction>2020/04/08 02:01:48.000.163,=C:\Sistemas2\Projetos\Unit1.pas</Transaction>
+    <Transaction>2020/04/08 20:01:09.000.573,=C:\Sistemas2\Projetos\Unit1.pas</Transaction>
+    <Transaction>2020/04/17 20:20:03.000.584,=C:\Sistemas2\Projetos\Unit1.pas</Transaction>
+    <Transaction>2020/04/17 20:31:57.000.448,C:\Sistemas2\Projetos\Unit1.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\unitPrincipal.pas</Transaction>
+    <Transaction>2020/04/17 20:31:57.000.448,C:\Sistemas2\Projetos\Unit1.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\unitPrincipal.dfm</Transaction>
+    <Transaction>2020/04/17 20:32:08.000.332,C:\Sistemas2\Projetos\Project1.dproj=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\GestorRelatorio.dproj</Transaction>
+    <Transaction>2020/04/18 12:58:26.000.492,=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/18 12:58:54.000.325,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitDM.pas</Transaction>
+    <Transaction>2020/04/18 12:58:54.000.325,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitDM.dfm</Transaction>
+    <Transaction>2020/04/18 12:59:08.000.916,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\unitPrincipal.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitPrincipal.dfm</Transaction>
+    <Transaction>2020/04/18 12:59:08.000.916,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\unitPrincipal.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitPrincipal.pas</Transaction>
+    <Transaction>2020/04/18 13:02:57.000.241,=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit2.pas</Transaction>
+    <Transaction>2020/04/18 13:04:09.000.579,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit2.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitEditarRelatorio.pas</Transaction>
+    <Transaction>2020/04/18 13:04:09.000.579,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit2.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitEditarRelatorio.dfm</Transaction>
+    <Transaction>2020/04/18 16:51:14.000.329,=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/18 16:56:00.000.250,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitAbrirRelatorio.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/18 16:56:00.000.250,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitAbrirRelatorio.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/04/19 16:08:15.000.909,=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/19 16:09:12.000.537,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitNovoRelatorio.dfm=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/04/19 16:09:12.000.537,C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\codigo\unitNovoRelatorio.pas=C:\#Novo\007 - RWP\Desenvolvimento\Delphi7\GestorRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/26 19:46:38.000.958,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\GestorRelatorio\FastRelatorio.dproj=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\GestorRelatorio\GestorRelatorio.dproj</Transaction>
+    <Transaction>2020/04/27 22:12:40.000.747,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/27 22:13:05.000.021,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitClassRel.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/27 22:16:35.000.763,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/28 13:12:05.000.651,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/28 13:13:29.000.140,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitImagem.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/04/28 13:13:29.000.140,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitImagem.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/28 19:08:06.000.547,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/28 19:09:51.000.349,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitProcVariaveis.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/04/28 19:09:51.000.349,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitProcVariaveis.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/04/29 21:15:42.000.646,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitProcVariaveisRel.pas</Transaction>
+    <Transaction>2020/04/29 21:15:42.000.818,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitProcvariaveisRelNovo.pas</Transaction>
+    <Transaction>2020/04/30 15:28:03.000.223,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\AboutDemoForm.pas</Transaction>
+    <Transaction>2020/04/30 15:29:20.000.860,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\AboutDemoForm.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitSobre.pas</Transaction>
+    <Transaction>2020/04/30 15:29:20.000.860,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\AboutDemoForm.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitSobre.dfm</Transaction>
+    <Transaction>2020/05/02 14:06:04.000.569,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/02 14:06:51.000.662,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitExportacao.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/02 14:06:51.000.662,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitExportacao.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/02 14:53:34.000.840,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/02 14:54:21.000.242,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitImportacao.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/02 14:54:21.000.242,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitImportacao.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 14:28:02.000.539,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 14:32:58.000.884,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitConfiguracao.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 14:32:58.000.884,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitConfiguracao.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/03 16:18:52.000.625,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 16:19:29.000.407,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitTipoRelatorio.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/03 16:19:29.000.407,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitTipoRelatorio.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:06:03.000.054,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:07:01.000.736,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitConexao.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/03 20:07:01.000.736,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitConexao.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:40:08.000.345,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:40:59.000.434,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitLogin.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:40:59.000.434,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitLogin.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm</Transaction>
+    <Transaction>2020/05/03 20:53:47.000.168,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/03 20:54:38.000.406,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitLogin.pas</Transaction>
+    <Transaction>2020/05/03 20:54:38.000.406,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitLogin.dfm</Transaction>
+    <Transaction>2020/05/03 21:07:26.000.445,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\md5.pas</Transaction>
+    <Transaction>2020/05/04 09:21:20.000.171,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/04 09:22:21.000.594,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.dfm=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitTabelas.dfm</Transaction>
+    <Transaction>2020/05/04 09:22:21.000.594,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitTabelas.pas</Transaction>
+    <Transaction>2020/05/04 10:06:01.000.637,=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas</Transaction>
+    <Transaction>2020/05/04 10:06:12.000.996,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\Unit1.pas=C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\unitClassDDL.pas</Transaction>
+    <Transaction>2020/05/05 10:16:49.000.090,C:\#Novo\007 - RWP\Desenvolvimento\DelphiRio\FastRelatorio\codigo\md5.pas=</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone" Android="tablet" Android64="tablet"/>
+	</ActiveMobileDevice>
+</BorlandProject>
