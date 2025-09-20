@@ -191,7 +191,7 @@ begin
   dm.Arq.WriteString(dbeTipoBanco.Text, 'Banco', dbeBanco.Text);
 
   dm.Arq.WriteBinaryStream(dbeTipoBanco.Text, 'Senha', TStringStream.Create( dbeSenha.Text));
-
+                       //ronaldo
 end;
 
 procedure TformProcConexao.OcultarImagens;
